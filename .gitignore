@@ -1,0 +1,6 @@
+node_modules/
+results/
+aak-results/
+.env
+*.log
+.DS_Store

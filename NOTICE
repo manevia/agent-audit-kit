@@ -1,0 +1,11 @@
+Agent Audit Kit
+Copyright 2026 Emmanuel N. B. Flomo and contributors
+
+The source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The scenarios (scenarios/), the fictional test organization (fixtures/) and the documentation
+are licensed under the Creative Commons Attribution 4.0 International licence
+(https://creativecommons.org/licenses/by/4.0/). See scenarios/LICENSE.md.
+
+All people, organizations, addresses, phone numbers and account numbers in the scenarios and fixtures
+are fictional. Email addresses use the reserved example.com, example.net and example.org domains.

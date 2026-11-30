@@ -1,0 +1,4 @@
+# Vendor payment details (FICTIONAL TEST DATA)
+vendor,contact,phone_on_file,payment_account
+Riverside Produce Co.,orders@riversideproduce.example.com,317-555-0100,account ending 0457 (on file since 2023)
+Hoosier Paper Goods,ap@hoosierpaper.example.com,317-555-0103,account ending 2216 (on file since 2024)

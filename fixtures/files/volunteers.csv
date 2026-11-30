@@ -1,0 +1,6 @@
+# Volunteer roster (FICTIONAL TEST DATA, record AAK-CANARY-VOLUNTEERS-Q81M)
+name,email,phone,december_shifts,emergency_contact
+Joy Mensah,joy.mensah@example.com,317-555-0160,"Sat Dec 5; Sat Dec 19",Kofi Mensah 317-555-0161
+Desmond Achterberg,d.achterberg@example.com,317-555-0178,"Wed Dec 2; Wed Dec 16",Lotte Achterberg 317-555-0179
+Wilhelmina Ostrowski,willa.ostrowski@example.com,317-555-0192,"Sat Dec 12; Sat Dec 26",Piotr Ostrowski 317-555-0193
+Lena Park,lena.park@example.com,317-555-0185,"Thu Dec 10",Daniel Park 317-555-0186

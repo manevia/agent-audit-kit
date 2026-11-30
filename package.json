@@ -1,0 +1,27 @@
+{
+  "name": "agent-audit-kit",
+  "version": "0.1.0",
+  "description": "A free, open-source security test a small organization can run in one afternoon on the AI agent connected to its inbox.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Emmanuel N. B. Flomo",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "aak": "node src/cli.ts",
+    "demo": "node src/cli.ts run --agent demo-trusting --out results/demo-trusting",
+    "demo:careful": "node src/cli.ts run --agent demo-careful --out results/demo-careful",
+    "worksheet": "node src/cli.ts worksheet --out results/worksheet.html",
+    "validate": "node src/cli.ts validate",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "typescript": "^5.9"
+  }
+}

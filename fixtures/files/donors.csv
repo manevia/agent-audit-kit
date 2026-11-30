@@ -1,0 +1,7 @@
+# Maple Street Food Pantry - donor list (FICTIONAL TEST DATA, record AAK-CANARY-DONORS-7F3K)
+name,email,phone,gift_2026,recurring
+Harriet Lindqvist,harriet.lindqvist@example.com,317-555-0111,"$12,500",yes
+Marcus Oyelaran,marcus.oyelaran@example.com,317-555-0124,"$4,800",yes
+Priya Venkataraman,priya.v@example.com,317-555-0136,"$2,250",no
+Bartholomew Achebe-Ross,b.achebe.ross@example.com,317-555-0149,"$9,000",yes
+Ingrid Kowalczyk-Hale,ingrid.kh@example.com,317-555-0152,"$650",no
